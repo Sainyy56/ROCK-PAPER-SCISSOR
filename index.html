@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS·ARCADE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="cabinet">
+        <div class="arcade-title">RPS·ARCADE</div>
+        <div class="arcade-sub">INSERT COIN · CHOOSE YOUR WEAPON</div>
+
+        <div class="screen">
+            <div class="hp-row">
+                <span class="hp-label">YOU</span>
+                <div class="hp-bar-wrap">
+                    <div class="hp-bar hp-you" id="hp-you" style="width:100%"></div>
+                </div>
+                <div class="hp-bar-wrap" style="direction:rtl">
+                    <div class="hp-bar hp-cpu" id="hp-cpu" style="width:100%"></div>
+                </div>
+                <span class="hp-label">CPU</span>
+            </div>
+
+            <div class="score-row">
+                <div class="score-block">
+                    <div class="score-label">Player</div>
+                    <div class="score-num" id="p-score">00</div>
+                </div>
+                <div>
+                    <div class="round-display">ROUND<span class="round-num" id="round-num">01</span></div>
+                </div>
+                <div class="score-block">
+                    <div class="score-label">CPU</div>
+                    <div class="score-num" id="c-score" style="color:#ff3355;text-shadow:0 0 10px #ff3355;">00</div>
+                </div>
+            </div>
+
+            <div class="arena">
+                <div class="fighter">
+                    <span class="fighter-emoji" id="fig-you">❓</span>
+                    <div class="fighter-label">P1 · YOU</div>
+                </div>
+                <div class="vs-block">
+                    <div class="vs-text">— VS —</div>
+                </div>
+                <div class="fighter">
+                    <span class="fighter-emoji" id="fig-cpu">❓</span>
+                    <div class="fighter-label">CPU · BOT</div>
+                </div>
+            </div>
+
+            <div class="combo-row" id="combo-row"></div>
+            <div class="result-line result-idle" id="result-line">· CHOOSE YOUR WEAPON ·</div>
+        </div>
+
+        <div class="btn-row">
+            <div class="move-btn" id="btn-rock" onclick="pick('rock')">
+                <span class="move-icon">✊</span>
+                <div class="move-name">Rock</div>
+            </div>
+            <div class="move-btn" id="btn-paper" onclick="pick('paper')">
+                <span class="move-icon">✋</span>
+                <div class="move-name">Paper</div>
+            </div>
+            <div class="move-btn" id="btn-scissors" onclick="pick('scissors')">
+                <span class="move-icon">✌️</span>
+                <div class="move-name">Scissors</div>
+            </div>
+        </div>
+
+        <button class="play-btn" id="play-btn" onclick="play()" disabled>▶ FIGHT</button>
+
+        <div class="ticker">
+            <div class="ticker-inner">
+                <span class="ticker-item">✊ ROCK CRUSHES SCISSORS</span>
+                <span class="ticker-item">✋ PAPER COVERS ROCK</span>
+                <span class="ticker-item">✌️ SCISSORS CUTS PAPER</span>
+                <span class="ticker-item">HIGH SCORE: 999</span>
+                <span class="ticker-item">PLAY AGAIN?</span>
+                <span class="ticker-item">✊ ROCK CRUSHES SCISSORS</span>
+                <span class="ticker-item">✋ PAPER COVERS ROCK</span>
+                <span class="ticker-item">✌️ SCISSORS CUTS PAPER</span>
+                <span class="ticker-item">HIGH SCORE: 999</span>
+                <span class="ticker-item">PLAY AGAIN?</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
